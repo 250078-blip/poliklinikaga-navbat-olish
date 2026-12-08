@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="uz">
+<ghead>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Poliklinikaga navbat olish</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>Poliklinikaga Onlayn Navbat</h1>
+    <p>Shifokor qabuliga oldindan yoziling</p>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Navbat olish</h2>
+      
+      <form id="queueForm">
+        <div class="form-group">
+          <label for="fullName">Bemorning F.I.Sh.</label>
+          <input type="text" id="fullName" placeholder="Masalan: Azizbek Karimov" required />
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Telefon raqam</label>
+          <input type="tel" id="phone" placeholder="+998 90 123 45 67" required />
+        </div>
+
+        <div class="form-group">
+          <label for="doctor">Shifokorni tanlang</label>
+          <select id="doctor" required>
+            <option value="">-- Shifokorni tanlang --</option>
+            <option value="Terapevt (101-xona)">Terapevt — 101-xona</option>
+            <option value="Kardiolog (204-xona)">Kardiolog — 204-xona</option>
+            <option value="LOR (112-xona)">LOR — 112-xona</option>
+            <option value="Stomatolog (305-xona)">Stomatolog — 305-xona</option>
+          </select>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="date">Sana</label>
+            <input type="date" id="date" required />
+          </div>
+
+          <div class="form-group">
+            <label for="timeSlot">Vaqt</label>
+            <select id="timeSlot" required>
+              <option value="09:00">09:00</option>
+              <option value="09:30">09:30</option>
+              <option value="10:00">10:00</option>
+              <option value="10:30">10:30</option>
+              <option value="11:00">11:00</option>
+              <option value="14:00">14:00</option>
+              <option value="14:30">14:30</option>
+            </select>
+          </div>
+        </div>
+
+        <button type="submit" class="btn">Navbat olish</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Olingan navbatlar</h2>
+      <div id="queueList" class="queue-list">
+        <p class="empty-text">Hozircha navbat olinmagan.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="frontend/backend/script.js"></script>
+</body>
+</html>
